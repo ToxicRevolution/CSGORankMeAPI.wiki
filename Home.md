@@ -1,1 +1,5 @@
-Welcome to the CSGORankMeAPI wiki!
+CSGORankMeAPI is for use with a web interface to allow users to view the stats from Counter Strike Global Offensive servers running the RankMe plugin found <a href='https://forums.alliedmods.net/showthread.php?p=1456869'>Here</a> or Kento's version found <a href="https://forums.alliedmods.net/showthread.php?t=290063">Here</a>
+
+I had two intentions when I started working on this API system. The first was to allow people who know how to interact with APIs but don't necessarily have the knowledge to create the DB calls to get the player information from their RankMe database, to be able to create their own UI atop this API. The second was I wanted to explore further the possibilities with Laravel. I recently started to mess around with Frameworks instead of remaking the wheel with everything I did. Laravel is where I started and what I continue to explore.
+
+Feel free to <a href="https://www.kltv.co/twitter">Tweet</a> me with your questions or to add me on <a href="https://www.kltv.co/steam">Steam</a>. I would be more than happy to assist you with any issues you may have!
