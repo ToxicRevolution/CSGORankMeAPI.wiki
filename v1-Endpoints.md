@@ -34,5 +34,7 @@ ___
 
 This endpoint has not sort ability or the ability to give you more or less players. It will only give you the top 100 players in your database, unless you go and edit the code.
 
+You will get an array with `id, name, steam, kills, deaths, assists, score` for each player.
+
 Example: `{yourdomain}/api/v1/top` would give you the top 100 players in descending order.
 ___
