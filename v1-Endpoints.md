@@ -30,7 +30,7 @@ ___
 
 **Top**
 
-**/top** - _Base endpoint for generic player data._
+**/top** - _Top 100 player listing._
 
 This endpoint has not sort ability or the ability to give you more or less players. It will only give you the top 100 players in your database, unless you go and edit the code.
 
