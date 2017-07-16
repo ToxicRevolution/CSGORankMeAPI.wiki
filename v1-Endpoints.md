@@ -16,6 +16,8 @@ You can use `number=` to specify the number of results you would like to be retu
 
 Also you can use a sort query string as well `sort=` 
 
+You will get an array with `id, name, steam, kills, deaths, assists, score` for each player.
+
 Example: `{yourdomain}/api/v1/players?number=10&sort=desc` would give you 10 players back in a descending order.
 ___
 
